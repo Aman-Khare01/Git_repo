@@ -1,2 +1,3 @@
 Hello, and welcom to git...
-Hello
+switch to Newbranch
+add newchanges
